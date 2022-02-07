@@ -26,7 +26,7 @@
           <SSIS:Property SSIS:Name="CreatorComputerName">NOTE-IBPT-028</SSIS:Property>
           <SSIS:Property SSIS:Name="Description">
           </SSIS:Property>
-          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAE9jl3HG8ZES0Gfo4nitilwAAAAACAAAAAAADZgAAwAAAABAAAAD2fnQ83PK6ad/HSkGqyqYSAAAAAASAAACgAAAAEAAAAL0rZJkJ4naSdjEwohAyX1CIAAAAczSN77HAeAc3JN/a+KjjNym/l+Hu9sonkSwMGSzurr7j2uzpBGeDRn9QKDlKY1298V3sxR5idlSaIe1jOudoZTm5cvpBB319V0fl/ZtYZ15Uag76Co+QhFN9pUzvdqQajmXUaFBJwbEdRG/d9MZXp9Jq2kbLn0knr3bhLXvWmiv1dAqwvhdUxRQAAAAq6wyIzX/UvlnjUDl8yvrUvC3mqw==</SSIS:Property>
+          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAE9jl3HG8ZES0Gfo4nitilwAAAAACAAAAAAADZgAAwAAAABAAAAB5Y9/cSpJggGMMVHO4kgnqAAAAAASAAACgAAAAEAAAAM3EkcuhGGEN7mu1LhZ7Rs+IAAAA9sZand6EhdQJcMDtXZdYZ75kBufeOK+K9HlZIznddWxQJl4FfjvmPqgnBCbPJvDVJr/lEXDyjkCpzWzaawYmHjWJqID6s2d+ivcjMNsZSWYGpmE9hHFjnVEygGA0qJ1PPzQwb0T/uA5/e2lJFjg/90eK1w1IOjH/thhgLXEiu22KQCMcDSA1wxQAAACMLsafyNaQmT2nQkyavqhlagywXQ==</SSIS:Property>
           <SSIS:Property SSIS:Name="FormatVersion">1</SSIS:Property>
         </SSIS:Properties>
         <SSIS:Packages>
@@ -42,10 +42,10 @@
                 <SSIS:Property SSIS:Name="Name">Package</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">5</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">7</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{10CDDED5-9720-467B-BE0B-8952DACDF961}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{2CCCE110-F003-4415-B6E9-BB8647AE2ECA}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -204,7 +204,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                    <SSIS:Property SSIS:Name="Value">Data Source=SQL-IBPTEC-050;Initial Catalog=DFe_API;Provider=SQLNCLI11.1;Integrated Security=SSPI;Auto Translate=False;</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">Data Source=SQL-IBPTEC-050;User ID=ibpt_nfc_importer_webdfe;Initial Catalog=DFe_Coleta;Provider=SQLNCLI11.1;Persist Security Info=True;Auto Translate=False;</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
@@ -264,7 +264,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                    <SSIS:Property SSIS:Name="Value">DFe_API</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">DFe_Coleta</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
@@ -323,6 +323,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">ibpt_nfc_importer_webdfe</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
