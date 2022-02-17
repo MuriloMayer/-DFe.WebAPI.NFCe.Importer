@@ -15,8 +15,8 @@
       <SSIS:Project SSIS:ProtectionLevel="EncryptSensitiveWithUserKey" xmlns:SSIS="www.microsoft.com/SqlServer/SSIS">
         <SSIS:Properties>
           <SSIS:Property SSIS:Name="ID">{31cced6b-50b7-4a6e-9ee0-9074358128c9}</SSIS:Property>
-          <SSIS:Property SSIS:Name="Name">DFe.WebAPI.NFCe.Importer</SSIS:Property>
-          <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+          <SSIS:Property SSIS:Name="Name">DFe.WebAPI.NFCe.Importer.ispac</SSIS:Property>
+          <SSIS:Property SSIS:Name="VersionMajor">0</SSIS:Property>
           <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
           <SSIS:Property SSIS:Name="VersionBuild">0</SSIS:Property>
           <SSIS:Property SSIS:Name="VersionComments">
@@ -26,7 +26,7 @@
           <SSIS:Property SSIS:Name="CreatorComputerName">NOTE-IBPT-028</SSIS:Property>
           <SSIS:Property SSIS:Name="Description">
           </SSIS:Property>
-          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAE9jl3HG8ZES0Gfo4nitilwAAAAACAAAAAAADZgAAwAAAABAAAAB5Y9/cSpJggGMMVHO4kgnqAAAAAASAAACgAAAAEAAAAM3EkcuhGGEN7mu1LhZ7Rs+IAAAA9sZand6EhdQJcMDtXZdYZ75kBufeOK+K9HlZIznddWxQJl4FfjvmPqgnBCbPJvDVJr/lEXDyjkCpzWzaawYmHjWJqID6s2d+ivcjMNsZSWYGpmE9hHFjnVEygGA0qJ1PPzQwb0T/uA5/e2lJFjg/90eK1w1IOjH/thhgLXEiu22KQCMcDSA1wxQAAACMLsafyNaQmT2nQkyavqhlagywXQ==</SSIS:Property>
+          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA8wqCwAzyH0yF2ZCfCDg5TQAAAAACAAAAAAADZgAAwAAAABAAAAC89waut+SQq3WAhuFJjILHAAAAAASAAACgAAAAEAAAANwesaJmsFH0qSZTnh9EIzaIAAAA6ocLRpfjtkEHcznhvqOYkvm70kxKG2AhpUFuLdOnLICIWmLyvPSGMifEEPQmArGS4R3aH7VOfxZogQON8C8dOaOah3sxw8P6ZI7aOkFZIZukfXQlOigcsg1nZUllizQDuzb/LKhIb8SkQapfrpz/34h0OGMPoYyh+oKHL+EFOrLlmImxA1zLzxQAAACfn6/WEECVNWZXQM+69qJaIONkeQ==</SSIS:Property>
           <SSIS:Property SSIS:Name="FormatVersion">1</SSIS:Property>
         </SSIS:Properties>
         <SSIS:Packages>
