@@ -1,11 +1,13 @@
 # DFe.WebAPI.NFCe.Importer
 
 ### Sobre 
-O objetivo dessa aplicação é coletar as NFC's da fila WebDFe do Service Bus e armazená-las em formato JSON no banco de dados. 
+O objetivo dessa aplicação é coletar as NFC's da fila de saída da WebDFe no Service Bus e armazená-las em formato JSON no banco de dados. 
 
 ### Script do Usuário
 ```
-CREATE USER ibpt_nfc_importer_webdfe
+CREATE LOGIN ibpt_nfc_importer_webdfe WITH PASSWORD NnqVj41P5HfPbli0m0E3
+GO
+CREATE USER ibpt_nfc_importer_webdfe FOR LOGIN ibpt_nfc_importer_webdfe
 GRANT EXEC ON [DFe_Coleta] TO ibpt_nfc_importer_webdfe
 GRANT SELECT, UPDATE ON [DFe_Coleta].[dbo].[NFCe_Controle] TO ibpt_nfc_importer_webdfe
 GRANT INSERT ON [DFe_Coleta].[dbo].[NFCe] TO ibpt_nfc_importer_webdfe
