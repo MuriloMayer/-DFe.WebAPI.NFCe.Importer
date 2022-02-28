@@ -26,7 +26,7 @@
           <SSIS:Property SSIS:Name="CreatorComputerName">NOTE-IBPT-028</SSIS:Property>
           <SSIS:Property SSIS:Name="Description">
           </SSIS:Property>
-          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA8wqCwAzyH0yF2ZCfCDg5TQAAAAACAAAAAAADZgAAwAAAABAAAAC89waut+SQq3WAhuFJjILHAAAAAASAAACgAAAAEAAAANwesaJmsFH0qSZTnh9EIzaIAAAA6ocLRpfjtkEHcznhvqOYkvm70kxKG2AhpUFuLdOnLICIWmLyvPSGMifEEPQmArGS4R3aH7VOfxZogQON8C8dOaOah3sxw8P6ZI7aOkFZIZukfXQlOigcsg1nZUllizQDuzb/LKhIb8SkQapfrpz/34h0OGMPoYyh+oKHL+EFOrLlmImxA1zLzxQAAACfn6/WEECVNWZXQM+69qJaIONkeQ==</SSIS:Property>
+          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAE9jl3HG8ZES0Gfo4nitilwAAAAACAAAAAAADZgAAwAAAABAAAADVb/15ZgHktABYSIvvV5TfAAAAAASAAACgAAAAEAAAAAYfzxeRhysTzuVPZ0kYTBGIAAAAKCkbGHRx98fWBTTv4c8DeJqh0kXr6+a+3mWC+iQa2nVPPr0itUovMFrfxmJXkXOy6kaELvctV0nJEyXloQYUlVLLhtHtps4BAuzmX8x4mX4BPa+UycsUHSwkrh1L++XKzl5bisnTJhoPNnZiEhObGHXouOjcOg2644irkPwG3nXU24oTwJmsChQAAADyjdJ9TJTp80vixUm8Y4ApuDBU4Q==</SSIS:Property>
           <SSIS:Property SSIS:Name="FormatVersion">1</SSIS:Property>
         </SSIS:Properties>
         <SSIS:Packages>
@@ -42,16 +42,30 @@
                 <SSIS:Property SSIS:Name="Name">Package</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">7</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">10</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{2CCCE110-F003-4415-B6E9-BB8647AE2ECA}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{C4FEF8FF-09A0-4F38-9DC1-D4E8164C233E}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
                 <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
               </SSIS:Properties>
               <SSIS:Parameters>
+                <SSIS:Parameter SSIS:Name="ApiVersion">
+                  <SSIS:Properties>
+                    <SSIS:Property SSIS:Name="ID">{9A546BCB-FE79-441B-B109-1C86BB79658F}</SSIS:Property>
+                    <SSIS:Property SSIS:Name="CreationName">
+                    </SSIS:Property>
+                    <SSIS:Property SSIS:Name="Description">
+                    </SSIS:Property>
+                    <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">api-version=2012-03</SSIS:Property>
+                    <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
+                  </SSIS:Properties>
+                </SSIS:Parameter>
                 <SSIS:Parameter SSIS:Name="MessageQuantity">
                   <SSIS:Properties>
                     <SSIS:Property SSIS:Name="ID">{35DBC95E-2709-4C56-A948-00E1956FECB9}</SSIS:Property>
@@ -62,7 +76,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                    <SSIS:Property SSIS:Name="Value">1</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">250</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">9</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
