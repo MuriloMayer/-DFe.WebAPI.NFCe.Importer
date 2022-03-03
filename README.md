@@ -24,7 +24,6 @@ GO
 | **Dado**       | Homologação| Produção |
 | --------------------- | --- | ---|
 | **Namespace:**        | servicebus-test.ibpt.org.br:9355/ns-dfe-webapi |  servicebus.ibpt.org.br:9355/ns-dfe-webapi |
-| **Fila de Entrada:**  | nfc-collect-webdfe | nfc-collect-webdfe |
 | **Fila de Saída:**    | nfc-result-webdfe | nfc-result-webdfe |
 | **Lock Duration:**    | 2 min | 5 min |
 | **Queue Settings:**   | Enable DeadLetter on Message Expiration | Enable DeadLetter on Message Expiration |
